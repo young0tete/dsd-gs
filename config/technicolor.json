@@ -1,0 +1,95 @@
+{
+    "_comment1": "parameters for the initialization and classifier",
+    "init_resolution": [
+        136,
+        256
+    ],
+    "org_resolution": [
+        1088,
+        2048
+    ],
+    "tidx": 0,
+    "view_selection": "NPS",
+    "vnum": 2,
+    "vidx": [
+        0,
+        1
+    ],
+    "_comment_scene_views": "per-scene default DepthSplat input views (view selection and number of views). --vnum / --view_selection override these values.",
+    "scene_views": {
+        "Birthday": {
+            "view_selection": "NPS",
+            "vnum": 4
+        },
+        "Fabien": {
+            "view_selection": "NPS",
+            "vnum": 4
+        },
+        "Painter": {
+            "view_selection": "NPS",
+            "vnum": 4
+        },
+        "Theater": {
+            "view_selection": "NPS",
+            "vnum": 4
+        },
+        "Train": {
+            "view_selection": "FPS",
+            "vnum": 4
+        }
+    },
+    "classifier_ths_ratio": 0.001171875,
+    "classifier_interval": 5,
+    "_comment2": "parameters for depthsplat",
+    "depthsplat_ckpt": "pretrained/depthsplat-gs-base-re10kdl3dv-448x768-randview2-6-f8ddd845.pth",
+    "depthsplat_experiment": "dl3dv",
+    "_comment3": "parameters for optimization. densify=3 ('techni' mode in helper_train.py) must be used instead of dynerf's default 2 - mode 2 includes a z<4.5 prune heuristic tied to DyNeRF's LLFF-normalized coordinate scale that deletes all Technicolor dynamic Gaussians (Technicolor uses raw, unnormalized rig coordinates).",
+    "stablizer_resolution": 2,
+    "dynamic_refiner_resolution": 2,
+    "stablizer_type": "3dgs",
+    "dynamic_refiner_type": "stg_lite",
+    "dynamic_refiner_render_mode": "static_caching",
+    "stablizer_iter": 15000,
+    "dynamic_iter": 20000,
+    "SH_degree": 0,
+    "test_idx": 10,
+    "duration": 50,
+    "stablizer_densify": true,
+    "stg_densify": true,
+    "densify": 3,
+    "EMS_activate": true,
+    "_comment4": "parameters for stabilizer",
+    "stabilizer_opa_pruning_ths": 0.005,
+    "stabilizer_grad_ths": 0.0002,
+    "stabilizer_densification_interval": 100,
+    "stabilizer_densification_limit_type": "ED",
+    "stabilizer_densification_limit_ED": 750,
+    "stabilizer_densification_limit": null,
+    "_comment5": "parameters for dynamic refiner",
+    "dynref_opa_pruning_ths": 0.005,
+    "dynref_grad_ths": 0.0002,
+    "dynref_densification_interval": 100,
+    "dynref_densification_limit": 6,
+    "data_device": "cpu",
+    "gtisint8": 1,
+    "num_workers": 4,
+    "stablizer_batch": 1,
+    "dynamic_batch": 2,
+    "_comment6": "parameters for rendering",
+    "render_mode": "static_caching",
+    "render_opacity_acc": 0.9999,
+    "render_resolution": 2,
+    "fast_luminance_threshold": 0.02,
+    "_comment7": "parameters for profiling",
+    "show_denom": true,
+    "point_per_pixel": true,
+    "_comment8": "Technicolor-specific: per-scene absolute start-frame of the 50-frame window used (see thirdparty/SpacetimeGaussians/script/pre_technicolor.py)",
+    "frame_offsets": {
+        "Birthday": 151,
+        "Fabien": 51,
+        "Painter": 100,
+        "Theater": 51,
+        "Train": 151
+    },
+    "stab_init_iso": true
+}

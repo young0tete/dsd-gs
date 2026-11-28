@@ -1,0 +1,10 @@
+# GitHub language stats: thirdparty/ is treated as vendored code and left out.
+# The Static-Caching rasterizers below are DSD-GS code, so count them.
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/forward_lite_bgimg/*.cu linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/forward_lite_bgimg/cuda_rasterizer/* linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/forward_lite_bgimg_dz/*.cu linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/forward_lite_bgimg_dz/cuda_rasterizer/* linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/gaussian_rasterization_ch3_bgimg/*.cu linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/gaussian_rasterization_ch3_bgimg/cuda_rasterizer/* linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/gaussian_rasterization_ch3_bgimg_dz/*.cu linguist-vendored=false
+thirdparty/SpacetimeGaussians/thirdparty/gaussian_splatting/submodules/gaussian_rasterization_ch3_bgimg_dz/cuda_rasterizer/* linguist-vendored=false
