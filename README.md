@@ -102,8 +102,8 @@ This code builds on [Spacetime Gaussians](https://github.com/oppo-us-research/Sp
 
 ```bibtex
 @misc{han2026dsdgs,
-  title         = {DSD-GS: Dynamic-Static Decomposition of Gaussian Splatting for Efficient and High-Fidelity Dynamic Scene Reconstruction},
-  author        = {Youngtae Han and Sung-hwan Han and Youngmin Yi},
+  title         = {DSD-GS: Snapshot Dynamic-Static Decomposition of Gaussian Splatting for Efficient Dynamic Scene Reconstruction and Fast Rendering},
+  author        = {Youngtae Han and Youngmin Yi},
   year          = {2026},
   eprint        = {2605.30863},
   archivePrefix = {arXiv},
